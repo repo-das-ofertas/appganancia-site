@@ -1,28 +1,29 @@
 <!doctype html>
-<html lang="es">
-<head>
+<html lang="es-MX">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="facebook-domain-verification" content="d5kgcxxnpqe1al314l1mb2urrufst6" />
 <title>Mis Ventas | AppGanancia</title>
-<meta name="description" content="La app que anota tu venta en unos cuantos toques y te muestra al momento tu ganancia. Pagas una sola vez, sin Excel y sin mensualidad.">
-<meta name="theme-color" content="#8e2757">
-<link rel="preload" as="image" href="img/vsl-capa.jpg" fetchpriority="high">
+<meta name="description" content="La app que anota tu venta en pocos toques y te muestra al instante cuánto ganaste. Pago único, sin Excel y sin mensualidad.">
+<meta name="theme-color" content="#3f3a45">
+<link rel="preload" as="image" href="img/hero-resumen.webp" fetchpriority="high">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="96x96" href="img/favicon-96.png">
 <link rel="apple-touch-icon" href="img/favicon-180.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Hay vendedoras pagando por trabajar sin saberlo.">
-<meta property="og:description" content="La app que anota tu venta en unos cuantos toques y te muestra al momento tu ganancia. Un solo pago, sin mensualidad.">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Vendes todos los días. ¿Pero sabes cuánto te quedó?">
+<meta property="og:description" content="La app que anota tu venta en pocos toques y te muestra al instante cuánto ganaste. $265 MXN, una sola vez.">
 <meta property="og:image" content="https://appganancia.com/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 :root{
-  --vinho:#8e2757; --vinho-esc:#5c1838; --vinho-prof:#3d0f24;
-  --rose:#f6e7ee; --rose2:#fdf6f9; --creme:#fffaf6;
-  --tinta:#2a1f28; --cinza:#6f6478; --linha:#ecdfe6;
+  --grafite:#3f3a45; --grafite-esc:#2b2730; --grafite-prof:#18161b;
+  --nevoa:#ece9ef; --nevoa2:#f7f5f9; --creme:#faf9fb;
+  --tinta:#25222a; --cinza:#6b6772; --linha:#e2dfe6;
   --dourado:#c9a227; --verde:#1e7d4f; --verde-bg:#e8f5ee;
   --verm:#b3261e; --verm-bg:#fdeceb;
   --r-sm:10px; --r:16px; --r-lg:26px;
@@ -45,13 +46,11 @@ h2{font-size:var(--s4);margin-bottom:14px}
 h3{font-size:var(--s2)}
 .serif{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.5px}
 .olho{font-size:11.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--vinho);margin-bottom:9px}
+  color:var(--grafite);margin-bottom:9px}
 .centro{text-align:center}
-
-/* ---------------- HERO ---------------- */
 .hero{position:relative;background:
-   radial-gradient(120% 90% at 12% 0%, #a12f66 0%, transparent 55%),
-   linear-gradient(168deg,var(--vinho) 0%,var(--vinho-esc) 52%,var(--vinho-prof) 100%);
+   radial-gradient(120% 90% at 12% 0%, #6b6772 0%, transparent 55%),
+   linear-gradient(168deg,var(--grafite) 0%,var(--grafite-esc) 52%,var(--grafite-prof) 100%);
   color:#fff;overflow:hidden;padding:26px 0 40px}
 .hero:before{content:'';position:absolute;inset:0;pointer-events:none;opacity:.5;
   background-image:radial-gradient(rgba(255,255,255,.07) 1px, transparent 1px);
@@ -59,14 +58,13 @@ h3{font-size:var(--s2)}
 .hero .w{position:relative;z-index:2}
 .marca{height:38px;width:auto;margin-bottom:30px}
 .chapeu{font-size:11.5px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;
-  color:#f0c6d8;margin-bottom:12px}
+  color:#c9c3cf;margin-bottom:12px}
 .hero h1{font-size:var(--s5);margin-bottom:16px}
-.hero h1 .serif{display:block;color:#ffd7e8}
-.sub{font-size:clamp(16px,15px + .5vw,19px);color:#f7e4ec;max-width:34ch;margin-bottom:26px}
+.hero h1 .serif{display:block;color:#ece9ef}
+.sub{font-size:clamp(16px,15px + .5vw,19px);color:#ece9ef;max-width:34ch;margin-bottom:26px}
 .sub b{color:#fff;font-weight:700}
-
+.chapeu,.hero h1,.sub{text-align:center;margin-left:auto;margin-right:auto}
 .palco{position:relative;display:flex;justify-content:center;padding:8px 0 4px}
-/* dobra: no celular a VSL aparece inteira sem rolar */
 @media (max-width:899px){
   .hero{padding-top:16px}
   .hero .marca{height:30px;margin-bottom:12px}
@@ -75,7 +73,6 @@ h3{font-size:var(--s2)}
   .sub{font-size:15.5px;line-height:1.42;margin-bottom:14px;max-width:32ch}
   .palco{padding:0 0 4px}
   .fone{width:min(268px,64vw)}
-  .palco .vsl{width:min(340px,86vw)}   /* VSL grande: no celular a legenda e a tela do app precisam ser lidas */
 }
 @media (max-width:899px) and (max-height:700px){
   .hero{padding-top:10px}
@@ -84,7 +81,6 @@ h3{font-size:var(--s2)}
   .hero h1{font-size:clamp(22px,5.8vw,27px);margin-bottom:7px}
   .sub{font-size:14px;line-height:1.36;margin-bottom:10px}
   .fone{width:min(228px,58vw)}
-  .palco .vsl{width:min(312px,80vw)}
 }
 @media (max-width:899px){
   .hero-txt{display:flex;flex-direction:column}
@@ -99,104 +95,66 @@ h3{font-size:var(--s2)}
 }
 @media (min-width:900px){ .palco-mob{display:none} }
 .fone{position:relative;width:min(300px,72vw);border-radius:34px;padding:9px;
-  background:linear-gradient(160deg,#3b2530,#1d1218);
+  background:linear-gradient(160deg,#2b2730,#18161b);
   box-shadow:0 30px 60px -28px rgba(20,4,12,.85), 0 0 0 1px rgba(255,255,255,.09) inset;
   animation:flutua 7s ease-in-out infinite}
-.fone .tela{border-radius:26px;overflow:hidden;background:var(--rose2);aspect-ratio:720/1280}
+.fone .tela{border-radius:26px;overflow:hidden;background:var(--nevoa2);aspect-ratio:360/738}
 .fone .tela img,.fone .tela video{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.vsl{position:relative;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.vsl video{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.fone.fone-vsl .tela{aspect-ratio:406/728}
+.fone.fone-vsl{padding:0;background:none;border-radius:24px;animation:none;
+  box-shadow:0 26px 56px -24px rgba(20,4,12,.8),0 0 0 1px rgba(255,255,255,.14)}
+.fone.fone-vsl .tela{border-radius:24px;background:#18161b}
+.vsl .barra{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(0,0,0,.28);z-index:3}
+.vsl .barra i{display:block;height:100%;width:0;background:var(--rosa,#1e7d4f);transition:width .2s linear}
+.vsl .som{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  z-index:4;background:rgba(20,4,12,.30);transition:opacity .25s ease}
+.vsl.tocando .som{opacity:0;pointer-events:none}
+.vsl .som b{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:7px;
+  width:104px;height:104px;border-radius:50%;background:rgba(255,255,255,.94);
+  box-shadow:0 10px 30px -8px rgba(20,4,12,.6);animation:pulsa 2.2s ease-in-out infinite}
+.vsl .som svg{width:38px;height:38px;fill:none;stroke:#18161b;stroke-width:2;
+  stroke-linecap:round;stroke-linejoin:round}
+.vsl .som span{font-size:11.5px;font-weight:800;color:#18161b;letter-spacing:.02em;text-transform:uppercase}
+@keyframes pulsa{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@media (prefers-reduced-motion:reduce){.vsl .som b{animation:none}}
 @keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 @media (prefers-reduced-motion:reduce){.fone{animation:none}}
-
-/* ---------- VSL do hero: cartao de video vertical (406x722, 9:16), sem moldura de celular ---------- */
-.vsl{--vsl-fundo:#140a10;--vsl-tinta:#3d0f24;--vsl-vidro:rgba(29,18,24,.66);--vsl-acento:#ff3d8b;--vsl-fonte:var(--sans);
-  position:relative;width:min(300px,72vw);aspect-ratio:406/722;margin:0 auto;border-radius:24px;overflow:hidden;
-  background:var(--vsl-fundo);box-shadow:0 26px 56px -24px rgba(20,4,12,.8),0 0 0 1px rgba(255,255,255,.14);
-  cursor:pointer;-webkit-tap-highlight-color:transparent}
-.vsl video{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
-.vsl .som{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:8px;border:1.5px solid rgba(255,255,255,.35);border-radius:20px;padding:15px 16px 14px;background:var(--vsl-vidro);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#fff;cursor:pointer;box-shadow:0 10px 26px rgba(30,22,48,.28)}
-.vsl .som-ic{width:54px;height:54px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;animation:vsl-anel 1.8s ease-out infinite}
-.vsl .som-t{font:800 13px/1.2 var(--vsl-fonte);opacity:.85;white-space:nowrap}
-.vsl .som-b{font:900 16px/1.2 var(--vsl-fonte);white-space:nowrap}
-@keyframes vsl-anel{0%{box-shadow:0 0 0 0 rgba(255,255,255,.55)}100%{box-shadow:0 0 0 14px rgba(255,255,255,0)}}
-@media (prefers-reduced-motion: reduce){.vsl .som-ic{animation:none}}
-.vsl.com-som .som{display:none}
-.vsl .pausa{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:rgba(30,22,48,.25)}
-.vsl .pausa i{width:74px;height:74px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center}
-.vsl .pausa i:after{content:"";margin-left:6px;border-left:22px solid var(--vsl-tinta);border-top:14px solid transparent;border-bottom:14px solid transparent}
-.vsl.parado .pausa{display:flex}
-.vsl .ctl{position:absolute;left:0;right:0;bottom:5px;height:46px;display:flex;align-items:center;gap:6px;padding:0 8px;background:linear-gradient(rgba(20,16,32,0),rgba(20,16,32,.62));opacity:0;pointer-events:none;transition:opacity .25s}
-.vsl.com-som.ctl-on .ctl,.vsl.com-som.parado .ctl{opacity:1;pointer-events:auto}
-.vsl .cb{flex:0 0 32px;height:32px;border:0;border-radius:50%;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
-.vsl .tempo{color:#fff;font:800 11.5px/1 var(--vsl-fonte);text-shadow:0 1px 2px rgba(0,0,0,.5);font-variant-numeric:tabular-nums;white-space:nowrap}
-.vsl .esp{flex:1}
-.vsl .vol{width:48px;min-width:0;accent-color:var(--vsl-acento);margin:0}
-.vsl.sem-volume .vol{display:none}
-.vsl .prog{position:absolute;left:0;right:0;bottom:0;height:18px;cursor:pointer;touch-action:none}
-.vsl .prog:before{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:rgba(255,255,255,.5)}
-.vsl .prog i{position:absolute;left:0;bottom:0;height:5px;width:0;background:var(--vsl-acento)}
-
-/* etiquetas de recurso */
 .tags{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:22px 0 4px}
 .tg{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.96);
   border-radius:11px;padding:9px 10px;color:var(--tinta);
   box-shadow:0 10px 22px -14px rgba(20,4,12,.6)}
-.tg svg{width:16px;height:16px;flex-shrink:0;fill:none;stroke:var(--vinho);stroke-width:2.2;
+.tg svg{width:16px;height:16px;flex-shrink:0;fill:none;stroke:var(--grafite);stroke-width:2.2;
   stroke-linecap:round;stroke-linejoin:round}
 .tg span{font-size:12.5px;font-weight:700;line-height:1.25}
 .tg small{display:block;font-size:9px;font-weight:800;letter-spacing:.06em;
   color:var(--cinza);text-transform:uppercase}
 .tg.verde svg{stroke:var(--verde)}
-
 .selos{display:flex;flex-wrap:wrap;gap:7px;margin:22px 0 20px}
-.selos span{font-size:12px;font-weight:600;color:#f2d4e1;
+.selos span{font-size:12px;font-weight:600;color:#e2dfe6;
   border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 12px}
 .selos span.destaque{color:#fff;font-weight:800;background:rgba(255,255,255,.14);
   border-color:rgba(255,255,255,.55)}
-
-/* cartao de preco */
 .oferta{background:#fff;color:var(--tinta);border-radius:var(--r-lg);
   padding:22px 20px;text-align:center;box-shadow:0 24px 50px -26px rgba(20,4,12,.6)}
 .oferta .de{font-size:13px;font-weight:700;color:var(--cinza);margin-bottom:2px}
 .oferta .ancora{font-size:13px;line-height:1.45;color:var(--cinza);
   border-bottom:1px solid var(--linha);padding-bottom:11px;margin-bottom:13px}
+.oferta .ancora s{opacity:.85}
 .oferta .ancora b{color:var(--tinta);font-weight:700}
 .oferta .val{font-weight:800;font-size:clamp(46px,38px + 3vw,60px);line-height:1;
-  color:var(--vinho);letter-spacing:-2px}
+  color:var(--grafite);letter-spacing:-2px}
 .oferta .val sup{font-size:.42em;font-weight:800;vertical-align:super;letter-spacing:0}
-.oferta .val small{font-size:.3em;font-weight:800;letter-spacing:0;margin-left:5px}
 .oferta .uma{display:inline-block;background:var(--verde-bg);color:var(--verde);
   font-size:12.5px;font-weight:800;border-radius:999px;padding:5px 13px;margin:10px 0 16px}
-.cta{display:block;background:linear-gradient(165deg,var(--vinho),var(--vinho-esc));
+.cta{display:block;background:linear-gradient(165deg,var(--grafite),var(--grafite-esc));
   color:#fff;text-decoration:none;font-size:17px;font-weight:800;letter-spacing:-.2px;
-  border-radius:var(--r);padding:17px 18px;box-shadow:0 14px 26px -14px rgba(92,24,56,.8);
+  border-radius:var(--r);padding:17px 18px;box-shadow:0 14px 26px -14px rgba(43,39,48,.8);
   transition:transform .15s, box-shadow .15s}
 .cta:active{transform:translateY(1px)}
-.cta.claro{background:#fff;color:var(--vinho)}
+.cta.claro{background:#fff;color:var(--grafite)}
 .oferta .sob{font-size:12.5px;color:var(--cinza);margin-top:12px;line-height:1.5}
-
-/* ---------------- FAIXA DE PROVA ---------------- */
-/* um print so, cortado logo abaixo do horario da mensagem dela (o recorte e por CSS) */
-.faixa-prova{background:var(--rose2);border-bottom:1px solid var(--linha);padding:22px 0 24px}
-.faixa-prova .w{display:flex;flex-direction:column;align-items:center}
-.fp{background:#fff;border:1px solid var(--linha);border-radius:var(--r);
-  overflow:hidden;padding:0;margin:0;width:100%;max-width:340px;
-  box-shadow:0 10px 26px -20px rgba(61,15,36,.35)}
-.fp .recorte{aspect-ratio:1170/580;overflow:hidden;background:#0b141a}
-.fp .print{display:block;width:100%;height:auto;background:#0b141a}
-.fp figcaption{display:flex;align-items:center;gap:9px;padding:12px 16px;
-  border-top:1px solid var(--linha);
-  font-size:13.5px;font-weight:700;color:var(--cinza)}
-.fp figcaption .nome{line-height:1.3}
-.fp figcaption .onde{display:block;font-weight:400;font-size:12.5px}
-.fp-estrelas{display:flex;gap:2px;margin-left:auto;flex-shrink:0}
-.fp-estrelas svg{width:14px;height:14px;fill:#e8a02b}
-.ini{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:var(--vinho);
-  color:#fff;font-size:11.5px;font-weight:800;display:flex;align-items:center;justify-content:center}
-.fp-link{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;
-  font-size:14px;font-weight:700;color:var(--vinho);text-decoration:none;
-  border-bottom:1px solid rgba(142,39,87,.3)}
-
-/* ---------------- LISTAS E CARTOES ---------------- */
 .card{background:#fff;border:1px solid var(--linha);border-radius:var(--r);
   padding:6px 18px;box-shadow:0 12px 30px -26px rgba(61,15,36,.4)}
 .para{list-style:none}
@@ -205,62 +163,54 @@ h3{font-size:var(--s2)}
 .para li:last-child{border-bottom:0}
 .para li:before{content:'';flex-shrink:0;width:19px;height:19px;margin-top:2px;
   border-radius:50%;background:var(--verde-bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e7d4f' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") center/12px no-repeat}
-
 .nao{margin-top:20px}
 .nao .rot{font-size:14px;font-weight:800;color:var(--tinta);margin-bottom:2px}
-.para.neg li:before{background:var(--rose) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238e2757' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E") center/11px no-repeat}
+.para.neg li:before{background:var(--nevoa) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233f3a45' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E") center/11px no-repeat}
 .para.neg li{color:var(--cinza)}
-
 .dores{list-style:none;display:grid;gap:9px;margin:18px 0}
-.dores li{background:#fff;border:1px solid var(--linha);border-left:3px solid var(--vinho);
+.dores li{background:#fff;border:1px solid var(--linha);border-left:3px solid var(--grafite);
   border-radius:var(--r-sm);padding:13px 15px;font-size:15.5px}
 .remate{font-size:clamp(16px,15px + .5vw,18.5px);line-height:1.55;margin-top:4px}
-.remate b{color:var(--vinho)}
-
-/* passos */
+.remate b{color:var(--grafite)}
 .passos{list-style:none;counter-reset:p;display:grid;gap:11px;margin-top:20px}
 .passos li{display:flex;gap:13px;background:#fff;border:1px solid var(--linha);
   border-radius:var(--r);padding:15px 16px}
 .passos .num{flex-shrink:0;width:27px;height:27px;border-radius:50%;
-  background:linear-gradient(165deg,var(--vinho),var(--vinho-esc));color:#fff;
+  background:linear-gradient(165deg,var(--grafite),var(--grafite-esc));color:#fff;
   font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
 .passos .t{display:block;font-weight:800;font-size:16px;margin-bottom:2px}
 .passos .d{display:block;font-size:14.5px;color:var(--cinza);line-height:1.5}
-
+.tela-app{margin:22px auto 0;width:min(300px,72vw)}
+.tela-app>div{border-radius:0}
+.tela-app img{width:100%;height:auto;display:block}
 .legenda{font-size:13.5px;color:var(--cinza);text-align:center;margin-top:11px;
   max-width:40ch;margin-left:auto;margin-right:auto}
-
-/* familia de apps */
 .apps{display:grid;gap:11px;margin-top:20px}
 .app{background:#fff;border:1px solid var(--linha);border-radius:var(--r);padding:17px}
-.app.principal{border:2px solid var(--vinho);box-shadow:0 16px 34px -26px rgba(92,24,56,.6)}
+.app.principal{border:2px solid var(--grafite);box-shadow:0 16px 34px -26px rgba(43,39,48,.6)}
 .app .tag{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.12em;
   text-transform:uppercase;color:var(--cinza);border:1px solid var(--linha);
   border-radius:999px;padding:3px 9px;margin-bottom:9px}
-.app.principal .tag{color:#fff;background:var(--vinho);border-color:var(--vinho)}
+.app.principal .tag{color:#fff;background:var(--grafite);border-color:var(--grafite)}
 .app.principal{position:relative}
 .app .selo{position:absolute;top:-10px;right:14px;background:var(--dourado);color:#3a2c05;
   font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
   border-radius:999px;padding:4px 11px;box-shadow:0 6px 14px -8px rgba(90,70,10,.8)}
 .apps-nota{font-size:13.5px;color:var(--cinza);margin-top:13px;line-height:1.55}
 .apps-nota b{color:var(--tinta)}
-.app .pr{float:right;font-weight:800;color:var(--vinho);font-size:17px}
+.app .pr{float:right;font-weight:800;color:var(--grafite);font-size:17px}
 .app h3{font-size:18px;margin-bottom:5px}
 .app p{font-size:14.5px;color:var(--cinza);line-height:1.5}
-
-/* tabela comparativa */
 .comp{width:100%;border-collapse:collapse;font-size:16px;margin:6px 0}
 .comp td{padding:13px 2px;border-bottom:1px solid var(--linha)}
 .comp td:last-child{text-align:right;font-weight:700;white-space:nowrap;color:var(--cinza)}
-.comp tr.nosso td{border-bottom:0;padding-top:16px;font-size:18px;font-weight:800;color:var(--vinho)}
-.comp tr.nosso td:last-child{color:var(--vinho)}
+.comp tr.nosso td{border-bottom:0;padding-top:16px;font-size:18px;font-weight:800;color:var(--grafite)}
+.comp tr.nosso td:last-child{color:var(--grafite)}
 .comp small{display:block;font-size:11px;font-weight:800;letter-spacing:.5px;
   text-transform:uppercase;color:var(--cinza);margin-top:3px}
-.comp tr.nosso small{color:var(--vinho);opacity:.88}
+.comp tr.nosso small{color:var(--grafite);opacity:.75}
 .inclui{font-size:14.5px;line-height:1.6;color:var(--cinza);margin-top:14px}
 .inclui b{color:var(--tinta)}
-
-/* dois caminhos */
 .caminhos{display:grid;gap:12px;margin-top:20px}
 .cam{border-radius:var(--r);padding:18px}
 .cam h3{font-size:17px;margin-bottom:12px}
@@ -274,8 +224,6 @@ h3{font-size:var(--s2)}
 .cam.bom h3{color:var(--verde)}
 .cam.bom li:before{content:'';position:absolute;left:0;top:6px;width:13px;height:13px;
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e7d4f' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") center/13px no-repeat}
-
-/* garantia */
 .garantia{background:linear-gradient(165deg,#fff,var(--verde-bg));border:1px solid #cfe8da;
   border-radius:var(--r-lg);padding:24px 20px;text-align:center}
 .garantia svg{width:38px;height:38px;margin:0 auto 12px;fill:none;stroke:var(--verde);
@@ -283,88 +231,71 @@ h3{font-size:var(--s2)}
 .garantia .olho{color:var(--verde)}
 .garantia h3{font-size:21px;margin-bottom:10px}
 .garantia p{font-size:15px;color:var(--cinza);line-height:1.6;max-width:46ch;margin:0 auto}
-
-/* depoimentos: o print manda no layout, o rodape e so a legenda */
-.depos{display:grid;gap:14px;align-items:start}
-@media (min-width:760px){.depos{grid-template-columns:1fr 1fr}}
-.prova{background:#fff;border:1px solid var(--linha);border-radius:var(--r);
-  overflow:hidden;padding:0;margin:0;
-  box-shadow:0 10px 26px -20px rgba(61,15,36,.35)}
-.prova .print{display:block;width:100%;height:auto;background:#0b141a}
-.prova .quem{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:700;
-  color:var(--cinza);padding:12px 16px;border-top:1px solid var(--linha)}
-.prova .quem .nome{line-height:1.3}
-.prova .quem .est{display:flex;gap:2px;margin-left:auto;flex-shrink:0}
-.prova .quem .est svg{width:13px;height:13px;fill:#e8a02b}
-.depos-nota{font-size:13px;color:var(--cinza);text-align:center;margin-top:18px;
-  line-height:1.55}
-
-/* FAQ */
 .faq{margin-top:18px;border-top:1px solid var(--linha)}
 details{border-bottom:1px solid var(--linha)}
 summary{list-style:none;cursor:pointer;padding:15px 34px 15px 0;position:relative;
   font-size:15.5px;font-weight:700;min-height:44px}
 summary::-webkit-details-marker{display:none}
 summary:after{content:'';position:absolute;right:4px;top:50%;margin-top:-5px;
-  width:10px;height:10px;border-right:2.2px solid var(--vinho);
-  border-bottom:2.2px solid var(--vinho);transform:rotate(45deg);transition:transform .2s}
+  width:10px;height:10px;border-right:2.2px solid var(--grafite);
+  border-bottom:2.2px solid var(--grafite);transform:rotate(45deg);transition:transform .2s}
 details[open] summary:after{transform:rotate(-135deg)}
 details .r{padding:0 0 16px;font-size:15px;color:var(--cinza);line-height:1.62}
 details .r b{color:var(--tinta)}
-
-/* fechamento */
-.fim{background:linear-gradient(168deg,var(--vinho),var(--vinho-prof));color:#fff;
+.fim{background:linear-gradient(168deg,var(--grafite),var(--grafite-prof));color:#fff;
   text-align:center;padding:52px 0}
 .fim h2{margin-bottom:12px}
-.fim h2 .serif{display:block;color:#ffd7e8}
-.fim p{color:#f7e4ec;margin-bottom:22px;font-size:16px}
+.fim h2 .serif{display:block;color:#ece9ef}
+.fim p{color:#ece9ef;margin-bottom:22px;font-size:16px}
 .fim .cta{max-width:420px;margin:0 auto}
-.fim .obs{font-size:12.5px;color:#e7bfd0;margin-top:12px}
-
+.fim .obs{font-size:12.5px;color:#c9c3cf;margin-top:12px}
 footer{background:var(--tinta);color:#c9bec6;font-size:13px;padding:30px 0 38px;
   line-height:1.65;text-align:center}
 footer .f-logo{height:34px;width:auto;margin:0 auto 16px;opacity:.9}
 footer .f-links{display:flex;gap:10px;justify-content:center;align-items:center;
   font-size:13.5px;font-weight:600}
 footer .f-links span{opacity:.4}
-footer .f-id{margin-top:14px;font-size:11.5px;opacity:.78;line-height:1.7}
+footer .f-id{margin-top:14px;font-size:11.5px;opacity:.55;line-height:1.7}
+footer .f-id a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.18)}
 footer .f-links a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;
   min-height:44px;padding:0 6px;border-bottom:1px solid rgba(255,255,255,.3)}
-
-/* barra fixa mobile */
 .barra{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,250,246,.94);
   backdrop-filter:blur(10px);border-top:1px solid var(--linha);padding:10px 16px;
   padding-bottom:calc(10px + env(safe-area-inset-bottom));display:none;gap:12px;align-items:center}
 .barra.on{display:flex}
-.barra .p{font-weight:800;color:var(--vinho);font-size:19px;line-height:1;white-space:nowrap}
+.barra .p{font-weight:800;color:var(--grafite);font-size:19px;line-height:1;white-space:nowrap}
 .barra .p small{display:block;font-size:10.5px;color:var(--cinza);font-weight:700}
-.barra .cta{flex:1;padding:14px 12px;font-size:16px;text-align:center}
+.barra .cta{flex:1;padding:14px 12px;font-size:16px}
 @media (min-width:900px){ .barra,.barra.on{display:none} }
-
-/* ---------------- DESKTOP ---------------- */
 @media (min-width:900px){
   section{padding:76px 0}
   .hero{padding:34px 0 66px}
   .hero .grade{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center}
-  .hero h1{max-width:none;font-size:min(44px,3.6vw)}
-  .hero h1 .serif{text-wrap:balance}
+  .hero h1{max-width:16ch}
   .sub{font-size:19.5px}
   .tags{grid-template-columns:1fr 1fr;gap:9px;max-width:440px}
   .oferta{max-width:430px}
-  .fp{max-width:380px}
   .apps{grid-template-columns:repeat(3,1fr);align-items:start}
   .caminhos{grid-template-columns:1fr 1fr;gap:16px}
-  .depos{grid-template-columns:1fr 1fr;gap:16px}
-  .prova{padding:22px}
   .passos{grid-template-columns:1fr 1fr}
   .comofunciona{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
+  .tela-app{margin-top:0;width:min(330px,100%)}
   .card{padding:8px 24px}
   h2{max-width:22ch}
-  .centro h2,h2.centro{max-width:none}
+  .centro h2{max-width:none}
 }
+.oferta .val small{font-size:.3em;font-weight:800;letter-spacing:0;margin-left:6px;color:var(--cinza)}
+.comp tr.nosso td:last-child small{font-size:11px;letter-spacing:.5px;margin-left:0}
+.fone.fone-app{animation:none}
+.fone.fone-app .tela{aspect-ratio:540/1000}
+.fone .tela.t-video{aspect-ratio:720/1280}
+.app .pr small{font-size:.7em;font-weight:800}
+@media (min-width:900px){h2.centro{max-width:none}}
+footer .f-id{opacity:.75}
 </style>
 
-<meta name="facebook-domain-verification" content="d5kgcxxnpqe1al314l1mb2urrufst6" />
+<!-- Meta Pixel: solo el base y el PageView. El Purchase sale únicamente por la CAPI de Cakto
+     (dos orígenes sin event_id duplican la conversión). No agregar fbq('track','Purchase') aquí. -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -380,103 +311,73 @@ fbq('track', 'PageView');
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1148101020880740&ev=PageView&noscript=1"
 alt=""/></noscript>
-<script async src="https://painel.labofertas.com/api/lp/script?k=6062b6ab7f3c717167390e5e30ebcf89"></script>
-<script>
-/* pais pelo fuso horario do aparelho (sem chamada externa, decide antes de pintar). AGN_PAIS escolhe a moeda do preco
-   mostrado; o checkout e um so para todos (a Cakto ve o pais pela conexao). Vazio = pais nao reconhecido. */
-(function(){try{var z=Intl.DateTimeFormat().resolvedOptions().timeZone||"",p="";
-var F={"America/Bogota":"CO","America/Santiago":"CL","America/Punta_Arenas":"CL","Pacific/Easter":"CL","America/Lima":"PE","America/Guayaquil":"EC","Pacific/Galapagos":"EC","America/Tegucigalpa":"HN","America/Santo_Domingo":"DO","America/Panama":"PA","America/El_Salvador":"SV","America/Guatemala":"GT","America/Costa_Rica":"CR","America/Managua":"NI","America/Asuncion":"PY","America/Montevideo":"UY","America/La_Paz":"BO","America/Caracas":"VE","America/Puerto_Rico":"PR","America/Havana":"CU","Europe/Madrid":"ES","Atlantic/Canary":"ES"};
-if(/^America\/(Mexico_City|Cancun|Merida|Monterrey|Matamoros|Chihuahua|Ciudad_Juarez|Ojinaga|Mazatlan|Bahia_Banderas|Hermosillo|Tijuana|Ensenada)$|^Mexico\//.test(z))p="MX";
-else if(F[z])p=F[z];
-else if(/^America\/(Argentina\/|Buenos_Aires$|Cordoba$|Catamarca$|Jujuy$|Mendoza$|Rosario$)/.test(z))p="AR";
-else if(/^America\/(Sao_Paulo|Fortaleza|Recife|Bahia|Belem|Manaus|Cuiaba|Campo_Grande|Porto_Velho|Boa_Vista|Rio_Branco|Maceio|Araguaina|Santarem|Noronha)$/.test(z))p="BR";
-else if(/^America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Boise|Indiana\/|Kentucky\/)|^Pacific\/Honolulu$/.test(z))p="US";
-window.AGN_PAIS=p;if(p==="MX")document.documentElement.className+=" mx"}catch(e){}
-/* trava: se o script de preco falhar, o numero aparece mesmo assim */
-setTimeout(function(){document.documentElement.classList.add("precio-ok")},2500)})();</script>
-<style>html:not(.precio-ok) [data-precio],html:not(.precio-ok) [data-precio-nota]{visibility:hidden}html:not(.mx) .so-mx{display:none!important}html.mx .fora-mx{display:none!important}.oferta .val.fora-mx{font-size:36px;letter-spacing:-.5px}</style>
+<!-- Visitas del panel: registra la visita y liga la venta a ella. No dispara nada en Meta ni cambia
+     UTM, sck o fbclid: solo agrega lab=lv_<sesion> al inicio de la URL del checkout, al tocar el botón. -->
+<script async src="https://painel.labofertas.com/api/lp/script?o=2026-10-lucro-na-mao-mx"></script>
 </head>
 <body>
 
 <!-- ============ HERO ============ -->
+<!-- VSL en español pendiente: cuando exista, el bloque .fone.fone-app de abajo (celular y escritorio)
+     se cambia por el bloque .fone.fone-vsl con <div class="vsl" data-vsl> del sitio de Brasil. El script ya lo maneja. -->
 <header class="hero">
   <div class="w">
     <img src="img/logo-appganancia-branca.png" alt="AppGanancia" width="480" height="116" class="marca">
     <div class="grade">
       <div class="hero-txt">
-        <div class="chapeu">Para quien vende ropa, perfume o maquillaje</div>
+        <div class="chapeu">Para quien vende por catálogo: ropa, maquillaje o accesorios</div>
         <h1>Vendes todos los días.
           <span class="serif">¿Pero sabes cuánto te quedó?</span></h1>
-        <p class="sub">Vendes bien, repones mercancía, pagas envíos y, a fin de mes,
-          <b>el dinero desaparece sin explicación</b>.</p>
+        <p class="sub">Anota tus ventas y lo que te deben, controla tu inventario y ve el resumen de tu ganancia en el panel.</p>
 
         <div class="palco palco-mob">
-          <div class="vsl" id="vsl">
-            <video id="vVsl" src="img/vsl.mp4" poster="img/vsl-capa.jpg" muted playsinline preload="none" width="406" height="722"
-                   aria-label="Cómo funciona la app, desde que agregas el producto hasta la ganancia de la venta"></video>
-            <button class="som" id="bSom" type="button">
-              <span class="som-ic"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" style="color:var(--vsl-tinta)" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z"/><path d="M15.5 9.5l5 5M20.5 9.5l-5 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>
-              <span class="som-t">Tu video ya empezó</span>
-              <span class="som-b">Toca para escuchar</span>
-            </button>
-            <div class="pausa"><i></i></div>
-            <div class="ctl">
-              <button class="cb" id="vslPlay" type="button" aria-label="Pausar"></button>
-              <span class="tempo" id="vslTempo">0:00 / 1:00</span><span class="esp"></span>
-              <button class="cb" id="vslSom" type="button" aria-label="Silenciar"></button>
-              <input class="vol" type="range" id="vslVol" min="0" max="1" step="0.05" value="1" aria-label="Volumen">
+          <div class="fone fone-app">
+            <div class="tela">
+              <img src="img/hero-resumen.webp" width="540" height="1080" decoding="async"
+                   alt="La app Mis Ventas en el celular: lo que te pagaron en el mes, tu ganancia, tus gastos y cuánto te quedó de verdad">
             </div>
-            <div class="prog" id="vslProg"><i id="vslProgI"></i></div>
           </div>
         </div>
 
         <div class="tags">
           <div class="tg"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span>Anotar ventas<small>en pocos toques</small></span></div>
-          <div class="tg verde"><svg viewBox="0 0 24 24"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg><span>Ganancia en pantalla<small>al instante</small></span></div>
-          <div class="tg"><svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3.3 8.3L12 13l8.7-4.7"/></svg><span>Control de inventario<small>se descuenta solo</small></span></div>
+          <div class="tg verde"><svg viewBox="0 0 24 24"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg><span>Ganancia<small>al instante</small></span></div>
+          <div class="tg"><svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3.3 8.3L12 13l8.7-4.7"/></svg><span>Inventario<small>se descuenta solo</small></span></div>
           <div class="tg"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Resumen del mes<small>cuánto te quedó</small></span></div>
-          <div class="tg"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 01-9.3 8.4 8.6 8.6 0 01-3.9-1L3 20l1.2-4.6a8.4 8.4 0 1116.8-3.9z"/></svg><span>Recibo por WhatsApp<small>para tu clienta</small></span></div>
+          <div class="tg"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 01-9.3 8.4 8.6 8.6 0 01-3.9-1L3 20l1.2-4.6a8.4 8.4 0 1116.8-3.9z"/></svg><span>Recibos<small>por WhatsApp</small></span></div>
           <div class="tg"><svg viewBox="0 0 24 24"><path d="M16 3h-2a2 2 0 00-2 2v0a2 2 0 01-2 2H8"/><rect x="4" y="7" width="16" height="14" rx="2"/><path d="M9 13h6M9 17h4"/></svg><span>Quién te debe<small>con nombre</small></span></div>
         </div>
 
         <div class="selos">
           <span class="destaque">pago único, sin mensualidad</span>
-          <span>la usan vendedoras de verdad</span>
+          <span>funciona hasta sin señal</span>
           <span>con tarjeta, acceso inmediato</span>
         </div>
 
         <div class="oferta">
-          <div class="ancora so-mx">Las apps de mensualidad cobran de <b>$199 a $399</b> cada mes.
-            Aquí pagas <b>una sola vez</b>.</div>
-          <div class="ancora fora-mx">Las apps de mensualidad te cobran cada mes, todo el año.
+          <div class="ancora">Las apps con mensualidad te cobran cada mes, todo el año.
             Aquí pagas <b>una sola vez</b>.</div>
           <div class="de">paga una vez, úsala para siempre</div>
-          <div class="val" data-precio="front" data-forma="grande"><sup>$</sup>175<small>MXN</small></div>
-          <div class="uma" data-precio-nota>pago único, IVA y tarifa incluidos · sin mensualidad</div>
-          <a class="cta" href="https://pay.cakto.com.br/fecwm9c" data-checkout>Quiero organizar mi negocio</a>
-          <div class="sob">Con tarjeta, acceso inmediato · 7 días de garantía</div>
+          <div class="val"><sup>$</sup>265<small>MXN</small></div>
+          <div class="uma">pago único, sin mensualidad</div>
+          <a class="cta" href="#comprar">Quiero organizar mi negocio</a>
+          <div class="sob">Acceso inmediato con tarjeta · 14 días de garantía</div>
         </div>
       </div>
 
-      <div class="palco palco-desk"></div>
+      <div class="palco palco-desk">
+        <div class="fone fone-app">
+          <div class="tela">
+            <img src="img/hero-resumen.webp" width="540" height="1080" decoding="async"
+                 alt="La app Mis Ventas en el celular: lo que te pagaron en el mes, tu ganancia, tus gastos y cuánto te quedó de verdad">
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </header>
-<main>
 
-<!-- ============ FAIXA DE PROVA ============ -->
-<section class="faixa-prova">
-  <div class="w">
-    <figure class="fp">
-      <div class="recorte">
-        <img class="print" src="img/dep-alexandra.jpg" width="1170" height="1125" loading="lazy" decoding="async"
-          alt="Captura de conversación de WhatsApp: “La verdad sí me sirvió. Antes anotaba todo en mi cuaderno. Ya había visto algunas apps, pero no quería pagar una mensualidad. Así está mucho mejor: la app hace las cuentas y me deja todas las ventas calculadas y registradas.”">
-      </div>
-      <figcaption><span class="ini" aria-hidden="true">A</span><span class="nome">Alexandra, 40</span><span class="fp-estrelas" role="img" aria-label="5 de 5"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span></figcaption>
-    </figure>
-    <a class="fp-link" href="#depoimentos">ver las capturas de las conversaciones</a>
-  </div>
-</section>
+<main>
 
 <!-- ============ ES PARA TI ============ -->
 <section style="padding-top:58px">
@@ -485,16 +386,16 @@ setTimeout(function(){document.documentElement.classList.add("precio-ok")},2500)
     <h2>Es para ti <span class="serif">si…</span></h2>
     <div class="card">
       <ul class="para">
-        <li>Vendes ropa, perfume, maquillaje o bisutería por catálogo, WhatsApp o Instagram</li>
-        <li>Anotas las ventas en un cuaderno, en las notas del celular o las llevas de memoria</li>
+        <li>Vendes ropa, maquillaje, accesorios o bisutería por catálogo, WhatsApp o Instagram</li>
+        <li>Anotas tus ventas en una libreta, en las notas del celular o las llevas de memoria</li>
         <li>Ya probaste con Excel y te pareció demasiado complicado</li>
         <li>Quieres saber, sin hacer ninguna cuenta, cuánto te quedó de verdad en el mes</li>
-        <li>Estás empezando y quieres arrancar con todo en orden</li>
+        <li>Estás empezando y quieres arrancar bien organizada</li>
       </ul>
       <div class="nao">
         <div class="rot">No es para ti si…</div>
         <ul class="para neg">
-          <li>Tienes una tienda física con empleados y necesitas caja registradora o lector de códigos de barras</li>
+          <li>Tienes una tienda física con empleados y necesitas caja registradora, báscula o lector de códigos de barras</li>
           <li>Necesitas emitir facturas desde la app</li>
           <li>Quieres que otra persona vea los mismos datos desde otro celular al mismo tiempo</li>
         </ul>
@@ -503,8 +404,8 @@ setTimeout(function(){document.documentElement.classList.add("precio-ok")},2500)
   </div>
 </section>
 
-<!-- ============ LA CUENTA QUE NO CUADRA ============ -->
-<section style="background:var(--rose2);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)">
+<!-- ============ LAS CUENTAS QUE NO CUADRAN ============ -->
+<section style="background:var(--nevoa2);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)">
   <div class="w">
     <div class="olho">Las cuentas que nunca cuadran</div>
     <h2>¿Sabes cuidar el dinero <span class="serif">de tu negocio?</span></h2>
@@ -512,21 +413,21 @@ setTimeout(function(){document.documentElement.classList.add("precio-ok")},2500)
       compraste bolsas y empaques… y a fin de mes <b>no te quedó lo que pensabas</b>.</p>
     <ul class="dores">
       <li>Vendes y no sabes si ese producto te dejó ganancia <i>de verdad</i></li>
-      <li>Vuelves a pedir un producto que ya tenías, porque no recuerdas tu inventario</li>
-      <li>Se te olvida quién te quedó debiendo, y te da vergüenza cobrar</li>
+      <li>Vuelves a pedir un producto que ya tenías, porque no te acuerdas de tu inventario</li>
+      <li>Se te olvida quién te quedó a deber, y te da pena cobrar</li>
       <li>Mezclas el dinero del negocio con el dinero de la casa</li>
       <li>Cierras el mes sin saber a dónde se fue el dinero</li>
     </ul>
     <p class="remate"><b>Muchos negocios pequeños no cierran por falta de ventas. Cierran por falta
-      de control.</b> Vender ya sabes. Te falta ver lo que te deja cada venta.</p>
+      de control.</b> Vender ya sabes. Te falta ver lo que te dejó cada venta.</p>
   </div>
 </section>
 
-<!-- ============ COMO FUNCIONA ============ -->
+<!-- ============ CÓMO FUNCIONA ============ -->
 <section>
   <div class="w">
     <div class="olho">Cómo funciona</div>
-    <h2>Ahora son <span class="serif">unos pocos toques, y listo</span></h2>
+    <h2>Ahora son <span class="serif">pocos toques, y listo</span></h2>
     <div class="comofunciona">
       <div>
         <p style="margin-bottom:6px">Mis Ventas es una <b>app</b> que funciona en tu celular y
@@ -535,8 +436,8 @@ setTimeout(function(){document.documentElement.classList.add("precio-ok")},2500)
           en el celular.</p>
         <div class="palco" style="padding:0">
           <div class="fone">
-            <div class="tela">
-              <video data-src="img/demo-uso.mp4" data-poster="img/demo-uso-capa.jpg" data-sob-demanda width="720" height="1280"
+            <div class="tela t-video">
+              <video data-src="img/demo-uso.mp4" data-poster="img/demo-uso-capa.webp" data-sob-demanda width="720" height="1280"
                      muted loop playsinline preload="none"
                      aria-label="La app en uso: anotando una venta, descontándola del inventario y mostrando la ganancia"></video>
             </div>
@@ -548,10 +449,10 @@ setTimeout(function(){document.documentElement.classList.add("precio-ok")},2500)
       <ol class="passos">
         <li><span class="num">1</span><span><span class="t">Venta en pocos toques</span><span class="d">producto, cantidad y forma de pago. La ganancia de esa venta aparece al instante.</span></span></li>
         <li><span class="num">2</span><span><span class="t">Inventario que se descuenta solo</span><span class="d">vendiste, sale del inventario. Y te avisa cuando un producto se está acabando.</span></span></li>
-        <li><span class="num">3</span><span><span class="t">Lo que te deben, con nombre, y un botón para cobrar</span><span class="d">quién se lo llevó, cuánto falta y la lista de lo que tienes por cobrar.</span></span></li>
+        <li><span class="num">3</span><span><span class="t">Quién te debe, con nombre, y un toque para cobrar</span><span class="d">quién se llevó algo fiado, cuánto falta y la lista de lo que tienes por cobrar.</span></span></li>
         <li><span class="num">4</span><span><span class="t">Los que más ganancia te dejan en el mes</span><span class="d">descubre qué productos de verdad te dan dinero. Casi nunca son los que imaginas.</span></span></li>
         <li><span class="num">5</span><span><span class="t">Recibo para tu clienta por WhatsApp</span><span class="d">con el nombre de tu negocio, y sin mostrar cuánto ganaste.</span></span></li>
-        <li><span class="num">6</span><span><span class="t">Respaldo con un solo toque</span><span class="d">una hoja de cálculo que te mandas a tu WhatsApp o a tu Drive. ¿Cambiaste de celular? La restauras y sigues donde te quedaste.</span></span></li>
+        <li><span class="num">6</span><span><span class="t">Respaldo en hoja de cálculo, con un solo toque</span><span class="d">te lo mandas a tu WhatsApp. ¿Cambiaste de celular? Lo restauras y sigues donde te quedaste.</span></span></li>
         <li><span class="num">7</span><span><span class="t">Ya instalada, funciona hasta sin señal</span><span class="d">después de poner el ícono en tu pantalla de inicio, anotas ventas aunque el internet esté lento: tus datos se guardan en tu celular.</span></span></li>
       </ol>
     </div>
@@ -559,53 +460,53 @@ setTimeout(function(){document.documentElement.classList.add("precio-ok")},2500)
 </section>
 
 <!-- ============ LA FAMILIA ============ -->
-<section style="background:var(--rose2);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)">
+<section style="background:var(--nevoa2);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)">
   <div class="w">
     <div class="olho">La familia AppGanancia</div>
     <h2>Y hay dos más, <span class="serif">si las quieres</span></h2>
-    <p>La principal resuelve el control. Las otras dos son opcionales:
-      <b>puedes llevarte solo la principal</b>, sin ningún problema.</p>
+    <p>La principal resuelve el control. Al pagar eliges si quieres llevarte las otras dos.
+      <b>Puedes llevarte solo la principal</b>, sin ningún problema.</p>
     <div class="apps">
       <div class="app principal">
-        <div class="selo">La más elegida</div>
+        <div class="selo">Empieza por aquí</div>
         <div class="tag">La principal</div>
-        <span class="pr" data-precio="front" data-forma="curto">$175</span>
+        <span class="pr">$265 MXN</span>
         <h3>Mis Ventas</h3>
-        <p>Ventas, inventario, lo que te deben, gastos y el resumen del mes con tu ganancia.</p>
+        <p>Ventas, inventario, quién te debe, gastos y el resumen del mes con tu ganancia.</p>
       </div>
       <div class="app">
-        <div class="tag">Opcional al pagar</div>
-        <span class="pr" data-precio="bump" data-forma="mais">+$100</span>
-        <h3>Mensajes listos</h3>
-        <p>El mensaje para cobrar ya viene escrito, de una forma que no te hace quedar mal:
-          recordar, confirmar cuando te paga y volver a cobrar. Y trae los mensajes de novedades
-          y promociones para venderle al resto, con la imagen lista para tu estado de WhatsApp.</p>
+        <div class="tag">Opcional</div>
+        <span class="pr">+$132 MXN</span>
+        <h3>Mis Cobros</h3>
+        <p>El mensaje para cobrar ya viene escrito, de una forma que no suena pesada: recordar,
+          confirmar cuando te paga y volver a cobrar. Y además trae los mensajes de novedades
+          y promociones para venderle al resto.</p>
       </div>
       <div class="app">
-        <div class="tag">Opcional después de pagar</div>
-        <span class="pr" data-precio="upsell" data-forma="mais">+$251</span>
+        <div class="tag">Opcional</div>
+        <span class="pr">+$326 MXN</span>
         <h3>Mi Catálogo</h3>
         <p>En vez de mandar foto por foto y contestar “¿cuánto cuesta?”, los productos que ya
           tienes en tu inventario se convierten en un catálogo listo, con tu logo y el precio de
           cada uno, para mandar por WhatsApp.</p>
       </div>
     </div>
-    <p class="apps-nota"><b>Tú decides en el momento</b>, sin instalar nada más que el ícono.
-      Mensajes listos aparece al pagar, y Mi Catálogo, justo después de la compra. Si dices que
-      no, tu compra queda igual.</p>
+    <p class="apps-nota"><b>Tú eliges al momento de pagar</b>, sin instalar nada más que el
+      ícono. Puedes llevarte solo la principal: las otras dos aparecen para que decidas, y no
+      cambia nada si dices que no.</p>
   </div>
 </section>
 
-<!-- ============ POR QUE NO UN EXCEL ============ -->
+<!-- ============ ¿POR QUÉ NO UN EXCEL? ============ -->
 <section>
   <div class="w">
     <div class="olho">Comparando de verdad</div>
     <h2>¿Por qué no <span class="serif">un Excel?</span></h2>
     <table class="comp">
       <tr><td>Excel en el celular</td><td>celdas diminutas</td></tr>
-      <tr><td>App con mensualidad</td><td><span class="so-mx">$199 a $399 <b>al mes</b></span><span class="fora-mx">cobra <b>cada mes</b></span></td></tr>
+      <tr><td>App con mensualidad</td><td>cobra <b>cada mes</b></td></tr>
       <tr><td>App gratis de la tienda</td><td>anuncios y se traba</td></tr>
-      <tr class="nosso"><td>Mis Ventas</td><td><span data-precio="front">$175 MXN</span> una vez</td></tr>
+      <tr class="nosso"><td>Mis Ventas</td><td>$265 MXN una vez</td></tr>
     </table>
     <p class="inclui">Hecha para el pulgar, no para el mouse. Y se paga una sola vez:
       <b>nunca te vuelve a cobrar.</b></p>
@@ -613,7 +514,7 @@ setTimeout(function(){document.documentElement.classList.add("precio-ok")},2500)
 </section>
 
 <!-- ============ DOS CAMINOS ============ -->
-<section style="background:var(--rose2);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)">
+<section style="background:var(--nevoa2);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)">
   <div class="w">
     <div class="olho">La elección</div>
     <h2>Ahora tienes <span class="serif">dos caminos</span></h2>
@@ -621,10 +522,10 @@ setTimeout(function(){document.documentElement.classList.add("precio-ok")},2500)
       <div class="cam ruim">
         <h3>Seguir como estás</h3>
         <ul>
-          <li>anotando en el cuaderno</li>
+          <li>anotando en la libreta</li>
           <li>sin saber tu ganancia real</li>
           <li>comprando productos repetidos</li>
-          <li>deudas que se olvidan</li>
+          <li>fiados que se olvidan</li>
           <li>cierra el mes y el dinero desapareció</li>
         </ul>
       </div>
@@ -648,69 +549,38 @@ setTimeout(function(){document.documentElement.classList.add("precio-ok")},2500)
     <div class="olho centro">La oferta</div>
     <h2 class="centro">Empieza hoy por el precio <span class="serif">de una comida</span></h2>
     <table class="comp">
-      <tr class="so-mx"><td>App con mensualidad<small>Los planes de pago van de $199 a $399 al mes</small></td><td>$2,388 a $4,788<small>el primer año</small></td></tr>
-      <tr class="fora-mx"><td>App con mensualidad<small>Te cobra todos los meses</small></td><td>12 cobros<small>el primer año</small></td></tr>
+      <tr><td>App con mensualidad<small>Te cobra todos los meses</small></td><td>12 cobros<small>el primer año</small></td></tr>
       <tr><td>Y en el segundo año</td><td>cobra todo de nuevo</td></tr>
-      <tr class="nosso"><td>Mis Ventas<small>pagas una vez</small></td><td><span data-precio="front">$175 MXN</span><small>y nunca más</small></td></tr>
+      <tr class="nosso"><td>Mis Ventas<small>pagas una vez</small></td><td>$265 MXN<small>y nunca más</small></td></tr>
     </table>
-    <p class="inclui">Sin recortes: ventas, inventario, lo que te deben, gastos y el resumen del
-      mes, todo viene incluido. El respaldo, el recibo por WhatsApp, elegir el color de tu app y
-      las actualizaciones también. <b>Pagas una vez, y es tuya.</b></p>
+    <p class="inclui">Sin recortes: ventas, inventario, quién te debe, gastos y el resumen del mes
+      vienen incluidos. El respaldo, el recibo por WhatsApp, elegir el color de tu app y las
+      actualizaciones también. <b>Pagas una vez, y es tuya.</b></p>
 
-    <div class="oferta" style="margin:22px auto 0;box-shadow:0 18px 40px -22px rgba(61,15,36,.4);border:2px solid var(--vinho)">
-      <div class="val" data-precio="front" data-forma="grande"><sup>$</sup>175<small>MXN</small></div>
-      <div class="uma" data-precio-nota>pago único, IVA y tarifa incluidos · sin mensualidad</div>
+    <div class="oferta" style="margin:22px auto 0;box-shadow:0 18px 40px -22px rgba(61,15,36,.4);border:2px solid var(--grafite)">
+      <div class="val"><sup>$</sup>265<small>MXN</small></div>
+      <div class="uma">una sola vez, es tuya para siempre</div>
       <a class="cta" href="#" data-checkout>Quiero organizar mi negocio</a>
-      <div class="sob"><span class="so-mx">Tarjeta, OXXO o SPEI · pago seguro</span><span class="fora-mx">Tarjeta y otros medios según tu país · pago seguro</span><br>7 días de garantía incondicional</div>
+      <div class="sob">Pago con tarjeta · pago seguro · acceso inmediato<br>14 días de garantía incondicional</div>
     </div>
   </div>
 </section>
 
-<!-- ============ GARANTIA ============ -->
+<!-- ============ GARANTÍA ============ -->
 <section style="padding-top:0">
   <div class="w">
     <div class="garantia">
       <svg viewBox="0 0 24 24"><path d="M12 2.6l7.5 3v6.2c0 4.4-3 8.2-7.5 9.6-4.5-1.4-7.5-5.2-7.5-9.6V5.6l7.5-3z"/><path d="M8.6 12.2l2.4 2.4 4.4-4.8"/></svg>
-      <div class="olho">Garantía de 7 días</div>
-      <h3>¿No te gustó? Te devolvemos tu dinero.</h3>
-      <p>Úsala como quieras durante 7 días. Si sientes que no es para ti, pide el reembolso en
-        reembolso.cakto.com.br con el correo de tu compra y te devolvemos todo lo que pagaste,
-        sin tener que dar explicaciones. Es nuestra garantía y la cumplimos con gusto.</p>
+      <div class="olho">Garantía de 14 días</div>
+      <h3>¿No te gustó? Te regresamos tu dinero.</h3>
+      <p>Úsala como quieras durante 14 días. Si sientes que no es para ti, pide tu reembolso en
+        reembolso.cakto.com.br con el correo de tu compra y te regresamos todo lo que pagaste,
+        sin dar explicaciones. Es nuestra garantía y la cumplimos con gusto.</p>
     </div>
   </div>
 </section>
 
-<!-- ============ DEPOIMENTOS ============ -->
-<section id="depoimentos" style="background:var(--rose2);border-top:1px solid var(--linha)">
-  <div class="w">
-    <div class="olho">Quienes ya la usan</div>
-    <h2>Lo que ellas <span class="serif">contaron</span></h2>
-    <div class="depos">
-      <figure class="prova">
-        <img class="print" src="img/dep-denise.jpg" width="1170" height="1017" loading="lazy" decoding="async"
-             alt="Captura de conversación de WhatsApp: “Me gustó mucho, la verdad. Es muy fácil de usar, yo pensaba que iba a ser más complicado, pero lo aprendí solo y me está ayudando a organizarme mucho mejor, sobre todo con las entregas que siempre andaba cambiando. Y otra cosa, pagar solo una vez también fue lo que más me gustó.”">
-        <figcaption class="quem"><span class="ini" aria-hidden="true">D</span><span class="nome">Denise, 32</span><span class="est"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span></figcaption>
-      </figure>
-      <figure class="prova">
-        <img class="print" src="img/dep-aline.jpg" width="1170" height="1249" loading="lazy" decoding="async"
-             alt="Captura de conversación de WhatsApp: “¡No manches! La parte del control de inventario fue un alivio para mí. Antes tenía que estar anotando en una libreta cuántas piezas me quedaban y era horrible. Con eso ya me ayudó muchísimo. La parte de las ventas también está buenísima para registrar todo y tener los precios bien calculados. ¡Me encantó!”">
-        <figcaption class="quem"><span class="ini" aria-hidden="true">A</span><span class="nome">Aline, 28</span><span class="est"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span></figcaption>
-      </figure>
-      <figure class="prova">
-        <img class="print" src="img/dep-bruna.jpg" width="1170" height="1071" loading="lazy" decoding="async"
-             alt="Captura de conversación de WhatsApp: “Sí, claro que lo recomiendo. Es muy fácil de usar y no tiene un montón de cosas que ni necesitas. Lo que más me gustó es que no hay mensualidad, porque antes ya había pagado por otra app que sí cobraba cada mes y ni siquiera estaba tan buena.”">
-        <figcaption class="quem"><span class="ini" aria-hidden="true">B</span><span class="nome">Bruna, 30</span><span class="est"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span></figcaption>
-      </figure>
-      <figure class="prova">
-        <img class="print" src="img/dep-alexandra.jpg" width="1170" height="1125" loading="lazy" decoding="async"
-             alt="Captura de conversación de WhatsApp: “La verdad sí me sirvió. Antes anotaba todo en mi cuaderno. Ya había visto algunas apps, pero no quería pagar una mensualidad. Así está mucho mejor: la app hace las cuentas y me deja todas las ventas calculadas y registradas.”">
-        <figcaption class="quem"><span class="ini" aria-hidden="true">A</span><span class="nome">Alexandra, 40</span><span class="est"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FAQ ============ -->
+<!-- ============ DUDAS ============ -->
 <section>
   <div class="w">
     <div class="olho">Dudas</div>
@@ -734,30 +604,29 @@ setTimeout(function(){document.documentElement.classList.add("precio-ok")},2500)
       <details><summary>¿Necesito internet para usarla?</summary>
         <div class="r">Para abrir la app la primera vez y ponerla en tu pantalla de inicio, sí. Ya
         instalada, sigue funcionando <b>aunque el internet esté lento o no tengas señal</b>, porque
-        todo se guarda en tu propio celular: anotas la venta en la calle, en el transporte o en
+        todo se guarda en tu propio celular: anotas la venta en el tianguis, en el camión o en
         casa de la clienta y no pierdes nada.</div></details>
       <details><summary>¿Y si cambio de celular? ¿Pierdo todo?</summary>
         <div class="r">No, si usas el respaldo. Con un solo toque, la app genera una hoja de cálculo
         con todo (productos, ventas, gastos) y te la mandas a tu propio WhatsApp. En el celular
         nuevo, abres la app, eliges restaurar y sigues donde te quedaste. Como los datos se guardan
-        en el celular, <b>hacer el respaldo de vez en cuando es lo que te protege</b>, y la app te
+        en tu celular, <b>hacer el respaldo de vez en cuando es lo que te protege</b>, y la app te
         lo recuerda.</div></details>
       <details><summary>No sé nada de Excel. ¿Voy a poder usarla?</summary>
         <div class="r">Justo para eso existe. No hay fórmulas, ni celdas, ni pestañas. Tocas el
         producto, la cantidad, la forma de pago, y la venta queda anotada. <b>Quien nunca ha abierto
         un Excel en su vida la usa sin problema.</b></div></details>
       <details><summary>¿Me sirve si vendo postres, uñas o artesanías?</summary>
-        <div class="r">Sí. Está pensada para quien revende ropa, perfume y maquillaje, pero lo que
+        <div class="r">Sí. Está pensada para quien revende ropa, maquillaje y accesorios, pero lo que
         hace (anotar ventas, llevar el inventario, apuntar quién te debe y mostrarte la ganancia)
         sirve para cualquier negocio pequeño en el que compras o haces tu producto y lo
         vendes.</div></details>
       <details><summary>¿Emite factura?</summary>
         <div class="r">No. Es una app para llevar tus cuentas: te muestra tus ventas, tu inventario
-        y tu ganancia. La facturación es un tema para tu contador.</div></details>
+        y tu ganancia. La facturación es tema de tu contador.</div></details>
       <details><summary>¿Cómo la recibo después de pagar?</summary>
-        <div class="r">En cuanto se confirma tu pago <span class="so-mx">(con tarjeta, al instante; en OXXO, en cuanto se refleja)</span><span class="fora-mx">(con tarjeta o PayPal, al instante; con otros medios, en cuanto se acredita)</span>,
-        te llega el enlace de acceso a tu correo. Lo abres y ya la estás usando, sin esperar a que
-        alguien te la active.</div></details>
+        <div class="r">En cuanto se confirma tu pago, te llega el enlace de acceso a tu correo. Lo
+        abres y ya la estás usando: no hay espera ni activación manual.</div></details>
     </div>
   </div>
 </section>
@@ -767,7 +636,7 @@ setTimeout(function(){document.documentElement.classList.add("precio-ok")},2500)
   <div class="w">
     <h2>Mañana puedes saber
       <span class="serif">exactamente cuánto ganaste hoy</span></h2>
-    <p><span data-precio="front">$175 MXN</span>, una sola vez. Con 7 días de garantía.</p>
+    <p>$265 MXN, una sola vez. Con 14 días de garantía.</p>
     <a class="cta claro" href="#" data-checkout>Quiero organizar mi negocio</a>
     <div class="obs">Con tarjeta, el acceso llega al instante a tu correo</div>
   </div>
@@ -777,7 +646,7 @@ setTimeout(function(){document.documentElement.classList.add("precio-ok")},2500)
 
 <footer>
   <div class="w">
-    <img src="img/logo-appganancia-branca.png" alt="AppGanancia" width="150" height="36" class="f-logo">
+    <img src="img/logo-appganancia-branca.png" alt="AppGanancia" width="480" height="116" class="f-logo">
     <div class="f-links">
       <a href="termos.html">Términos de uso</a>
       <span>·</span>
@@ -787,25 +656,19 @@ setTimeout(function(){document.documentElement.classList.add("precio-ok")},2500)
   </div>
 </footer>
 
-<!-- barra fixa (aparece depois do hero) -->
+<!-- barra fija (aparece después del hero) -->
 <div class="barra" id="barra" role="complementary" aria-label="Comprar">
-  <div class="p"><span data-precio="front" data-forma="curto">$175</span><small><span data-precio-moeda>MXN</span> · pago único</small></div>
+  <div class="p">$265 MXN<small>una vez</small></div>
   <a class="cta" href="#" data-checkout>Quiero la app</a>
 </div>
 
 <script>
-/* checkout da Cakto (26/10/2026): produto em dolar, UM link para todos os paises. O checkout ve o pais pela conexao
-   e muda idioma, moeda e meios (Mexico: pesos, OXXO, SPEI, Mercado Pago; Colombia: PSE, Nequi; resto: cartao e PayPal).
-   O bump (Mensajes listos) nao esconde os meios locais, medido no Mexico e na Colombia. */
-var CHECKOUT = 'https://pay.cakto.com.br/fecwm9c';
+var CHECKOUT = 'https://pay.cakto.com.br/34o3up3';   /* Mis Ventas, oferta 34o3up3 (Cakto, dólar convertido a pesos) */
 (function(){
-  /* repasse de UTM + fbclid da landing para o checkout (fase 2.4 da funil-montar).
-     localStorage com validade de 7 dias (casa com a janela de clique do Meta), pra
-     sobreviver ao fechamento da aba: em 29/08/2026 medimos 12 de 109 pedidos chegando
-     na Cakto sem UTM nenhuma, com checkoutUrl limpa. O TTL nao e opcional: sem ele uma
-     UTM velha carimbaria uma visita organica futura, trocando erro visivel por invisivel.
-     ATENCAO ao alcance: localStorage e isolado por navegador, entao isto NAO cobre o pulo
-     do navegador do Instagram pro Chrome. Esse caso depende do _fbc na CAPI. */
+  /* Repasa UTM y fbclid de la página al checkout. localStorage con vigencia de 7 días (igual a la
+     ventana de clic de Meta) para sobrevivir al cierre de la pestaña. Sin vigencia, una UTM vieja
+     marcaría una visita orgánica futura. No cubre el salto del navegador de Instagram a Chrome:
+     ese caso depende del _fbc en la CAPI. */
   var TTL = 7 * 24 * 60 * 60 * 1000;
   var qs = location.search || '';
   try {
@@ -820,9 +683,8 @@ var CHECKOUT = 'https://pay.cakto.com.br/fecwm9c';
   var alvo = qs ? CHECKOUT + (CHECKOUT.indexOf('?')>=0?'&':'?') + qs.replace(/^\?/,'') : CHECKOUT;
   document.querySelectorAll('[data-checkout]').forEach(function(a){ a.href = alvo; });
 
-  /* barra fixa: ancora no HERO (elemento que comeca visivel; um alvo abaixo da
-     dobra nunca cruza a borda e o observer nao dispara). Recolhe quando um CTA
-     grande esta na tela, pra nao cobrir o botao da secao de compra. */
+  /* Barra fija: se ancla al HERO (empieza visible). Se esconde cuando un botón grande está en
+     pantalla, para no tapar el de la sección de compra. */
   var hero = document.querySelector('header.hero');
   var barra = document.getElementById('barra');
   var passouHero = false, ctaNaTela = false;
@@ -848,70 +710,54 @@ var CHECKOUT = 'https://pay.cakto.com.br/fecwm9c';
 </script>
 
 <script>
-/* preco do pais de quem abre (26/10/2026, Vini: o valor tem que ficar claro, no pais de quem acessa, e bem confiavel).
-   Pais: pelo IP (api.country.is), o mesmo criterio do checkout da Cakto; sem resposta em 1,5 s, o fuso (AGN_PAIS).
-   Valor: o TOTAL que o checkout cobra naquele pais (produto + tarifa de servico + imposto), em precos.json, que a
-   automacao .github/workflows/precos.yml refaz a partir do proprio checkout a cada 6 horas. Enquanto nao chega,
-   pinta com a RESERVA abaixo (copia do precos.json do dia da publicacao), pelo fuso.
-   Acima de 100 em moeda com centavos, arredonda pro inteiro (MX$174,90 vira $175): a diferenca pro checkout e de
-   centavos e o numero redondo nao parece outro preco. [moeda, front, bump, upsell, imposto] */
+/* VSL del hero (pendiente en español: hoy el hero muestra el celular con la app).
+   Reglas: sin controles, abre mudo en bucle, el botón de sonido reinicia desde cero.
+   Si no hay [data-vsl] en la página, este bloque solo carga el video de demostración. */
 (function(){
-  var RESERVA = {"AR":["ARS",12784,7360,18352],"BO":["BOB",92.58,53.02,132.85],"CL":["CLP",8056,4614,11560],"CO":["COP",25414,14555,36468],"CR":["CRC",3571,2045,5125],"DO":["DOP",480.22,275.04,689.11],"EC":["USD",7.59,4.35,10.89],"ES":["EUR",7.0,4.01,10.04],"GT":["GTQ",59.91,34.31,85.97],"HN":["HNL",210.38,120.49,301.89],"MX":["MXN",174.9,100.22,251.07,"IVA"],"PA":["USD",7.59,4.35,10.89],"PE":["PEN",27.88,15.96,40.0],"PR":["USD",7.59,4.35,10.89],"PY":["PYG",46584,26680,66846],"SV":["USD",7.59,4.35,10.89],"US":["USD",7.59,4.35,10.89],"UY":["UYU",323.97,185.54,464.88]};
-  var SEM_CENT = ['COP','CLP','PYG','CRC','ARS'];
-  var html = document.documentElement, fuso = window.AGN_PAIS || '';
-  function linha(r){ return r ? {moeda:r[0], front:r[1], bump:r[2], upsell:r[3], imposto:r[4] || null} : null; }
-  function tabelaReserva(){ var o = {}; Object.keys(RESERVA).forEach(function(k){ o[k] = linha(RESERVA[k]); }); return o; }
-  function nomePais(cc){ try { return new Intl.DisplayNames(['es'], {type:'region'}).of(cc); } catch(e){ return ''; } }
-  function partes(v, moeda, cc){
-    var dec = SEM_CENT.indexOf(moeda) < 0 && v < 100, loc = 'es-' + (cc || 'US'), n, s = '$';
-    try { n = new Intl.NumberFormat(loc, {minimumFractionDigits: dec ? 2 : 0, maximumFractionDigits: dec ? 2 : 0}).format(dec ? v : Math.round(v)); }
-    catch(e){ n = dec ? v.toFixed(2) : String(Math.round(v)); }
-    try { s = new Intl.NumberFormat(loc, {style:'currency', currency:moeda, currencyDisplay:'narrowSymbol'})
-            .formatToParts(1).filter(function(p){ return p.type === 'currency'; })[0].value; } catch(e){}
-    return {s:s, n:n, m:moeda};
-  }
-  function pinta(cc, p, emDolar){
-    if (!p) return;
-    html.classList.toggle('mx', cc === 'MX');
-    document.querySelectorAll('[data-precio]').forEach(function(el){
-      var v = p[el.getAttribute('data-precio')];
-      if (v == null) { el.style.visibility = 'hidden'; return; }
-      var x = partes(v, p.moeda, cc), f = el.getAttribute('data-forma');
-      if (f === 'grande') el.innerHTML = '<sup>' + x.s + '</sup>' + x.n + '<small>' + x.m + '</small>';
-      else if (f === 'mais') el.textContent = '+' + x.s + x.n + ' ' + x.m;
-      else if (f === 'curto') el.textContent = x.s + x.n;
-      else el.textContent = x.s + x.n + ' ' + x.m;
-      el.style.visibility = '';
+  document.querySelectorAll('[data-vsl]').forEach(function(box){
+    var v = box.querySelector('video');
+    var fill = box.querySelector('.barra i');
+    var somOn = false;
+    v.addEventListener('pause', function(){ if(!v.ended) v.play().catch(function(){}); });
+    v.addEventListener('contextmenu', function(e){ e.preventDefault(); });
+    function progresso(){
+      if (v.duration) fill.style.width = (v.currentTime / v.duration * 100) + '%';
+    }
+    v.addEventListener('timeupdate', progresso);
+    function ligarSom(){
+      if (somOn) return;
+      somOn = true;
+      box.classList.add('tocando');
+      v.loop = false;
+      v.muted = false;
+      v.currentTime = 0;
+      v.play().catch(function(){
+        v.muted = true; v.loop = true; somOn = false; box.classList.remove('tocando'); v.play();
+      });
+    }
+    var botao = box.querySelector('.som');
+    botao.addEventListener('click', function(e){ e.stopPropagation(); ligarSom(); });
+    botao.addEventListener('keydown', function(e){
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); ligarSom(); }
     });
-    document.querySelectorAll('[data-precio-moeda]').forEach(function(el){ el.textContent = p.moeda; });
-    var nome = nomePais(cc), extra = p.imposto ? p.imposto + ' y tarifa de servicio incluidos' : 'tarifa de servicio incluida';
-    var nota = emDolar || !nome ? 'Precio en dólares · pago único, sin mensualidad'
-                                : 'Total final para ' + nome + ', ' + extra + ' · pago único';
-    document.querySelectorAll('[data-precio-nota]').forEach(function(el){ el.textContent = nota; });
-    html.classList.add('precio-ok');
-  }
-  /* pais onde o checkout nao vende (o Brasil) ou fora da lista: mostra em dolar */
-  function escolhe(cc, tab){ return tab[cc] ? [cc, tab[cc], false] : ['US', tab.US, true]; }
-  var r0 = escolhe(fuso, tabelaReserva()); pinta(r0[0], r0[1], r0[2]);
-  function comTempo(url, ms){
-    var c = window.AbortController ? new AbortController() : null, t = setTimeout(function(){ if (c) c.abort(); }, ms);
-    return fetch(url, c ? {signal:c.signal, cache:'no-cache'} : {cache:'no-cache'})
-      .then(function(r){ clearTimeout(t); if (!r.ok) throw new Error(r.status); return r.json(); });
-  }
-  var salvo = ''; try { salvo = sessionStorage.getItem('agn_pais_ip') || ''; } catch(e){}
-  var pPais = salvo ? Promise.resolve(salvo) : comTempo('https://api.country.is/', 1500).then(function(j){
-    var c = String(j && j.country || '').toUpperCase(); try { if (c) sessionStorage.setItem('agn_pais_ip', c); } catch(e){}
-    return c || fuso; }).catch(function(){ return fuso; });
-  var pTab = comTempo('precos.json', 4000).then(function(j){ return j && j.paises; }).catch(function(){ return null; });
-  Promise.all([pPais, pTab]).then(function(r){
-    var e = escolhe(r[0], r[1] || tabelaReserva()); pinta(e[0], e[1], e[2]);
+    v.addEventListener('click', function(e){ e.preventDefault(); });
+    /* La página tiene dos VSL (celular y escritorio) y solo una se ve: solo la visible carga y toca. */
+    function visivel(){ return box.offsetParent !== null && box.getBoundingClientRect().width > 0; }
+    function comecar(){
+      if (!visivel() || box.dataset.iniciada) return;
+      box.dataset.iniciada = '1';
+      v.preload = 'auto';
+      v.play().catch(function(){});
+    }
+    comecar();
+    window.addEventListener('resize', comecar);
+    v.addEventListener('ended', function(){
+      somOn = false; box.classList.remove('tocando');
+      v.muted = true; v.loop = true; v.currentTime = 0; v.play().catch(function(){});
+    });
   });
-})();
-</script>
-<script>
-/* demo de uso (o player antigo da VSL saiu em 21/10/2026, entrou o padrao de VSL de pagina abaixo) */
-(function(){
-  /* demo de uso: o video e a capa so carregam quando a pessoa chega perto dele */
+
+  /* Video de demostración: el video y la portada cargan solo cuando la persona se acerca. */
   var demos = document.querySelectorAll('video[data-sob-demanda]');
   function carregar(d){
     if (d.dataset.carregado) return; d.dataset.carregado = '1';
@@ -924,69 +770,6 @@ var CHECKOUT = 'https://pay.cakto.com.br/fecwm9c';
     }, { rootMargin: '600px 0px' });
     demos.forEach(function(d){ io.observe(d); });
   } else { demos.forEach(carregar); }
-})();
-</script>
-<script>
-/* uma VSL so (21/10/2026): no computador o bloco vai para a coluna da direita. Roda ANTES do player, porque mover um video que ja toca pausa ele. */
-(function(){ var box = document.getElementById("vsl"), desk = document.querySelector(".palco-desk"), mob = document.querySelector(".palco-mob"); if (!box || !desk || !mob || !window.matchMedia) return;
-  var mq = window.matchMedia("(min-width:900px)");
-  var lugar = function(){ var alvo = mq.matches ? desk : mob; if (box.parentNode === alvo) return; var v = box.querySelector("video"), tocava = v && !v.paused; alvo.appendChild(box); if (tocava) { var p = v.play(); if (p && p.catch) p.catch(function(){}); } };
-  lugar(); if (mq.addEventListener) mq.addEventListener("change", lugar); else if (mq.addListener) mq.addListener(lugar);
-})();
-window.VSL_ROT = { pausa: "Pausar", play: "Reproducir", som: "Silenciar", mudo: "Activar el sonido" };
-</script>
-<script>
-/* VSL de pagina, padrao da fabrica (20/10/2026, o modelo da LP do Ingles con Tito): toca muda ao abrir; o primeiro toque
-   liga o som e volta ao comeco; depois o toque pausa e retoma; barra de progresso arrastavel; eventos vsl_* no pixel.
-   Rotulos por lingua em VSL_ROT (defina antes deste script para trocar; padrao em italiano). */
-(function () {
-  var $ = function (id) { return document.getElementById(id); };
-  var box = $("vsl"), v = $("vVsl"); if (!box || !v) return;
-  var ROT = window.VSL_ROT || { pausa: "Pausa", play: "Riproduci", som: "Disattiva l'audio", mudo: "Attiva l'audio" };
-  var ev = function (nome, extra) { try { (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: nome }, extra || {})); if (window.fbq) fbq("trackCustom", nome, extra || {}); } catch (e) {} };
-  var marcos = {};
-  var IC = {
-    play: '<svg viewBox="0 0 24 24" width="18" height="18" fill="#fff"><path d="M8 5v14l11-7z"/></svg>',
-    pausa: '<svg viewBox="0 0 24 24" width="18" height="18" fill="#fff"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>',
-    som: '<svg viewBox="0 0 24 24" width="19" height="19" fill="#fff"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>',
-    mudo: '<svg viewBox="0 0 24 24" width="19" height="19" fill="#fff"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9l5 6M21 9l-5 6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>'
-  };
-  var fmt = function (s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
-  var tocar = function () { var p = v.play(); if (p && p.catch) p.catch(function () {}); };
-  var icones = function () {
-    var mudo = v.muted || v.volume === 0;
-    $("vslPlay").innerHTML = v.paused ? IC.play : IC.pausa; $("vslPlay").setAttribute("aria-label", v.paused ? ROT.play : ROT.pausa);
-    $("vslSom").innerHTML = mudo ? IC.mudo : IC.som; $("vslSom").setAttribute("aria-label", mudo ? ROT.mudo : ROT.som);
-  };
-  var tCtl;
-  var mostra = function () { box.classList.add("ctl-on"); clearTimeout(tCtl); tCtl = setTimeout(function () { box.classList.remove("ctl-on"); }, 2600); };
-  var alterna = function () { if (v.paused) { tocar(); box.classList.remove("parado"); } else { v.pause(); box.classList.add("parado"); } mostra(); icones(); };
-  /* no iPhone o volume da pagina e so leitura (manda o botao do aparelho): fica so o liga e desliga do som */
-  try { v.volume = .5; if (Math.abs(v.volume - .5) > .01) box.classList.add("sem-volume"); v.volume = 1; } catch (e) { box.classList.add("sem-volume"); }
-  tocar(); ev("vsl_inicio"); icones();
-  box.onclick = function (e) {
-    if (e.target.closest(".ctl, .prog")) return;
-    if (!box.classList.contains("com-som")) { v.muted = false; v.currentTime = 0; box.classList.add("com-som"); box.classList.remove("parado"); tocar(); ev("vsl_som"); mostra(); icones(); return; }
-    alterna();
-  };
-  $("vslPlay").onclick = alterna;
-  $("vslSom").onclick = function () { v.muted = !v.muted; if (!v.muted && v.volume === 0) { v.volume = 1; $("vslVol").value = 1; } mostra(); icones(); };
-  $("vslVol").oninput = function () { v.volume = +$("vslVol").value; v.muted = v.volume === 0; mostra(); icones(); };
-  v.addEventListener("play", icones); v.addEventListener("pause", icones);
-  /* barra de progresso: sempre visivel; tocar ou arrastar nela leva o video para aquele ponto */
-  var prog = $("vslProg"), fill = $("vslProgI");
-  (function anda() { if (v.duration) { fill.style.width = (v.currentTime / v.duration * 100) + "%"; $("vslTempo").textContent = fmt(v.currentTime) + " / " + fmt(v.duration); } requestAnimationFrame(anda); })();
-  var busca = function (e) { var r = prog.getBoundingClientRect(); if (v.duration) v.currentTime = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) * v.duration; mostra(); };
-  prog.addEventListener("pointerdown", function (e) {
-    busca(e); try { prog.setPointerCapture(e.pointerId); } catch (x) {}
-    var mv = function (m) { busca(m); }; prog.addEventListener("pointermove", mv);
-    prog.addEventListener("pointerup", function () { prog.removeEventListener("pointermove", mv); }, { once: true });
-  });
-  v.addEventListener("timeupdate", function () {
-    if (v.muted || !v.duration) return;
-    [25, 50, 75].forEach(function (k) { if (!marcos[k] && v.currentTime / v.duration * 100 >= k) { marcos[k] = 1; ev("vsl_" + k); } });
-  });
-  v.addEventListener("ended", function () { if (!v.muted) { ev("vsl_fim"); box.classList.add("parado"); } else { v.currentTime = 0; tocar(); } });
 })();
 </script>
 </body>

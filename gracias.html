@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compra aprobada | AppGanancia</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Compra aprobada. Abre la app y actívala con el correo de tu compra.">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<!-- Página de gracias: Cakto manda aquí después del pago aprobado. No vende nada: solo lleva a la app.
+     Un solo enlace (/c/) para cualquier compra: la app libera por el correo de la compra lo que se llevó.
+     Sin píxel aquí: el Purchase lo manda Cakto. -->
+<style>
+:root{--vinho:#8e2757;--vinho-esc:#5c1838;--creme:#fffaf6;--rose2:#fdf6f9;
+  --tinta:#2a1f28;--cinza:#6f6478;--linha:#ecdfe6;--verde:#1e7d4f;--verde-bg:#e8f5ee}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+  background:var(--creme);color:var(--tinta);font-size:16.5px;line-height:1.6}
+.topo{background:linear-gradient(168deg,var(--vinho),var(--vinho-esc));padding:22px 0}
+.topo img{height:38px;width:auto;margin:0 auto;display:block}
+.w{max-width:520px;margin:0 auto;padding:0 20px}
+main.w{padding:30px 20px 40px}
+.ok{width:58px;height:58px;border-radius:50%;background:var(--verde-bg);display:grid;place-items:center;margin:0 auto 14px}
+.ok svg{width:30px;height:30px;fill:none;stroke:var(--verde);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+h1{font-size:26px;line-height:1.22;letter-spacing:-.4px;text-align:center;margin-bottom:22px}
+.cta{display:block;text-align:center;background:var(--vinho);color:#fff;text-decoration:none;font-weight:800;
+  font-size:18px;padding:18px;border-radius:14px;box-shadow:0 12px 26px -14px rgba(142,39,87,.75)}
+.cta:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+.passos{list-style:none;counter-reset:p;margin:24px 0 8px}
+.passos li{counter-increment:p;position:relative;padding:0 0 14px 42px}
+.passos li:before{content:counter(p);position:absolute;left:0;top:-1px;width:28px;height:28px;border-radius:50%;
+  background:var(--vinho);color:#fff;font-weight:800;font-size:14.5px;display:grid;place-items:center}
+.apple{display:flex;gap:12px;align-items:flex-start;background:#fff4e0;border:2px solid #e8a33a;border-radius:14px;
+  padding:14px 16px;margin:6px 0 22px;font-size:16px;line-height:1.45}
+.apple svg{width:26px;height:26px;flex:0 0 26px;fill:none;stroke:#9a5b00;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;margin-top:1px}
+.apple b{color:#7a4500;display:block;font-size:16.5px;margin-bottom:2px}
+.box{background:#fff;border:1px solid var(--linha);border-radius:14px;padding:16px 16px 6px;margin:0 0 18px}
+.box h2{font-size:16.5px;margin-bottom:10px}
+.box p{margin-bottom:10px;font-size:15.5px}
+.box b{color:var(--vinho)}
+.email{text-align:center;font-size:15px;color:var(--cinza);margin:6px 0 0}
+footer{border-top:1px solid var(--linha);padding:20px 0 28px;font-size:14.5px;color:var(--cinza);text-align:center}
+footer a{color:var(--vinho);font-weight:700;text-decoration:none;display:inline-block;padding:8px 2px}
+</style>
+</head>
+<body>
+<header class="topo"><img src="img/logo-appganancia-branca.png" alt="AppGanancia" width="480" height="116"></header>
+<main class="w">
+  <div class="ok" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></div>
+  <h1>¡Compra aprobada! Ahora solo abre tu app.</h1>
+
+  <a class="cta" href="https://repo-das-ofertas.github.io/appganancia-app/c/">Abrir mi app</a>
+
+  <ol class="passos">
+    <li>Toca en Abrir mi app.</li>
+    <li>Escribe el correo que usaste en la compra.</li>
+    <li>Listo. Si elegiste alguna app adicional al pagar, ya aparece desbloqueada.</li>
+  </ol>
+  <div class="apple" role="note">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 7.5v5.5"/><path d="M12 16.5h.01"/></svg>
+    <div><b>¿Pagaste con Apple Pay?</b>Usa el correo de tu cuenta de Apple, no otro.</div>
+  </div>
+
+  <div class="box">
+    <h2>Deja la app en la pantalla de tu celular</h2>
+    <p><b>iPhone:</b> en Safari, toca Compartir y luego Agregar a pantalla de inicio.</p>
+    <p><b>Android:</b> en Chrome, toca los tres puntos y luego Agregar a la pantalla principal (o Instalar app).</p>
+  </div>
+
+  <p class="email">El enlace también llegó a tu correo. ¿No lo encuentras? Revisa en spam y en promociones.</p>
+</main>
+<footer class="w">
+  ¿Alguna duda? Escríbenos al correo de soporte que viene en el mensaje de tu compra.<br>
+  <a href="index.html">Volver a la página principal</a>
+</footer>
+</body>
+</html>
