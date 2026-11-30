@@ -7,7 +7,7 @@
 <title>Mis Ventas | AppGanancia</title>
 <meta name="description" content="La app que anota tu venta en pocos toques y te muestra al instante cuánto ganaste. Pago único, sin Excel y sin mensualidad.">
 <meta name="theme-color" content="#3f3a45">
-<link rel="preload" as="image" href="img/hero-resumen.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/vsl-capa.jpg" fetchpriority="high">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="96x96" href="img/favicon-96.png">
 <link rel="apple-touch-icon" href="img/favicon-180.png">
@@ -318,8 +318,6 @@ alt=""/></noscript>
 <body>
 
 <!-- ============ HERO ============ -->
-<!-- VSL en español pendiente: cuando exista, el bloque .fone.fone-app de abajo (celular y escritorio)
-     se cambia por el bloque .fone.fone-vsl con <div class="vsl" data-vsl> del sitio de Brasil. El script ya lo maneja. -->
 <header class="hero">
   <div class="w">
     <img src="img/logo-appganancia-branca.png" alt="AppGanancia" width="480" height="116" class="marca">
@@ -331,10 +329,16 @@ alt=""/></noscript>
         <p class="sub">Anota tus ventas y lo que te deben, controla tu inventario y ve el resumen de tu ganancia en el panel.</p>
 
         <div class="palco palco-mob">
-          <div class="fone fone-app">
+          <div class="fone fone-vsl">
             <div class="tela">
-              <img src="img/hero-resumen.webp" width="540" height="1080" decoding="async"
-                   alt="La app Mis Ventas en el celular: lo que te pagaron en el mes, tu ganancia, tus gastos y cuánto te quedó de verdad">
+              <div class="vsl" id="vslMob" data-vsl>
+                <video src="img/vsl.mp4" poster="img/vsl-capa.jpg" width="406" height="728" muted loop playsinline preload="none"
+                       aria-label="Cómo funciona la app, desde registrar tus productos hasta ver cuánto te quedó de la venta"></video>
+                <div class="barra"><i></i></div>
+                <div class="som" role="button" tabindex="0" aria-label="Tocar con sonido, desde el inicio">
+                  <b><svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M16 9a4 4 0 0 1 0 6"/><path d="M19 6a8 8 0 0 1 0 12"/></svg><span>Escuchar</span></b>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -366,12 +370,18 @@ alt=""/></noscript>
       </div>
 
       <div class="palco palco-desk">
-        <div class="fone fone-app">
-          <div class="tela">
-            <img src="img/hero-resumen.webp" width="540" height="1080" decoding="async"
-                 alt="La app Mis Ventas en el celular: lo que te pagaron en el mes, tu ganancia, tus gastos y cuánto te quedó de verdad">
+        <div class="fone fone-vsl">
+            <div class="tela">
+              <div class="vsl" id="vslDesk" data-vsl>
+                <video src="img/vsl.mp4" poster="img/vsl-capa.jpg" width="406" height="728" muted loop playsinline preload="none"
+                       aria-label="Cómo funciona la app, desde registrar tus productos hasta ver cuánto te quedó de la venta"></video>
+                <div class="barra"><i></i></div>
+                <div class="som" role="button" tabindex="0" aria-label="Tocar con sonido, desde el inicio">
+                  <b><svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M16 9a4 4 0 0 1 0 6"/><path d="M19 6a8 8 0 0 1 0 12"/></svg><span>Escuchar</span></b>
+                </div>
+              </div>
+            </div>
           </div>
-        </div>
       </div>
     </div>
   </div>
@@ -710,7 +720,7 @@ var CHECKOUT = 'https://pay.cakto.com.br/34o3up3';   /* Mis Ventas, oferta 34o3u
 </script>
 
 <script>
-/* VSL del hero (pendiente en español: hoy el hero muestra el celular con la app).
+/* VSL del hero.
    Reglas: sin controles, abre mudo en bucle, el botón de sonido reinicia desde cero.
    Si no hay [data-vsl] en la página, este bloque solo carga el video de demostración. */
 (function(){
