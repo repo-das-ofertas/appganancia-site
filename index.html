@@ -294,7 +294,7 @@ footer .f-links a{color:#fff;text-decoration:none;display:inline-flex;align-item
 footer .f-id{opacity:.75}
 </style>
 
-<!-- Meta Pixel: solo el base y el PageView. El Purchase sale únicamente por la CAPI de Cakto
+<!-- Meta Pixel: solo el base y el PageView. El Purchase sale únicamente por la CAPI del panel
      (dos orígenes sin event_id duplican la conversión). No agregar fbq('track','Purchase') aquí. -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -355,7 +355,7 @@ alt=""/></noscript>
         <div class="selos">
           <span class="destaque">pago único, sin mensualidad</span>
           <span>funciona hasta sin señal</span>
-          <span>con tarjeta, acceso inmediato</span>
+          <span>tarjeta, OXXO, SPEI o Mercado Pago</span>
         </div>
 
         <div class="oferta">
@@ -365,7 +365,7 @@ alt=""/></noscript>
           <div class="val"><sup>$</sup>265<small>MXN</small></div>
           <div class="uma">pago único, sin mensualidad</div>
           <a class="cta" href="#" data-checkout>Quiero organizar mi negocio</a>
-          <div class="sob">Acceso inmediato con tarjeta · 14 días de garantía</div>
+          <div class="sob">Acceso inmediato con tarjeta, SPEI o Mercado Pago · también OXXO · 14 días de garantía</div>
         </div>
       </div>
 
@@ -571,7 +571,7 @@ alt=""/></noscript>
       <div class="val"><sup>$</sup>265<small>MXN</small></div>
       <div class="uma">una sola vez, es tuya para siempre</div>
       <a class="cta" href="#" data-checkout>Quiero organizar mi negocio</a>
-      <div class="sob">Pago con tarjeta · pago seguro · acceso inmediato<br>14 días de garantía incondicional</div>
+      <div class="sob">Pago seguro con tarjeta, OXXO, SPEI o Mercado Pago<br>14 días de garantía incondicional</div>
     </div>
   </div>
 </section>
@@ -647,7 +647,7 @@ alt=""/></noscript>
       <span class="serif">exactamente cuánto ganaste hoy</span></h2>
     <p>$265 MXN, una sola vez. Con 14 días de garantía.</p>
     <a class="cta claro" href="#" data-checkout>Quiero organizar mi negocio</a>
-    <div class="obs">Con tarjeta, el acceso llega al instante a tu correo</div>
+    <div class="obs">Con tarjeta, SPEI o Mercado Pago, el acceso llega al instante a tu correo. También puedes pagar en OXXO.</div>
   </div>
 </section>
 
@@ -672,7 +672,7 @@ alt=""/></noscript>
 </div>
 
 <script>
-var CHECKOUT = 'https://pay.cakto.com.br/34o3up3';   /* Mis Ventas, oferta 34o3up3 (Cakto, dólar convertido a pesos) */
+var CHECKOUT = 'https://pay.hotmart.com/D108140431V?checkoutMode=10';   /* Mis Ventas, oferta 03cmkkm4 (Hotmart, MX$ 228,45 + IVA = $265); checkoutMode=10 abre la página del builder con banner y bump */
 (function(){
   /* Repasa UTM y fbclid de la página al checkout. localStorage con vigencia de 7 días (igual a la
      ventana de clic de Meta) para sobrevivir al cierre de la pestaña. Sin vigencia, una UTM vieja
